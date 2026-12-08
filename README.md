@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am beginner and student at amrita vishwa vidyapeetham<br>
+i am beginner and student at amrita vishwa vidyapeetham,amaravati<br>
 
 
 ## 🌐 Socials:
